@@ -86,7 +86,64 @@
       <h2>Published work</h2>
       <p class="intro">Each box details one publication, or a set of related publications, of this task.</p>
       <!-- The boxes are generated from assets/publications.js: fill in "summary", "keyResults" and "figure" there. -->
-      <div class="details" id="details"></div>
+      <div class="details" id="details"><!-- prerendered:start -->
+    <article class="detail" id="saadi-deflectometry">
+      <header class="detail-head">
+        <div class="year">2025–26</div>
+        <div>
+          <span class="tag">PhD work · 4 contributions</span>
+          <h3>Deflectometry for measuring the elastic waves emitted by running cracks</h3>
+          <p class="authors">W. Saadi (PhD student), T. Heuzé, R. Seghir</p>
+          <ol class="contribs">
+            <li id="pub-">
+              <span class="c-year">2026</span>
+              <div>
+                <span class="c-type">Conference</span> <span class="c-venue">Photomécanique 2026, ENSAM, Paris, 26–29 October 2026</span>
+                <span class="c-title">Deflectometry for nanometric out-of-plane wave measurement in dynamic fracture: a digital twin validation approach</span>
+                
+              </div>
+            </li>
+            <li id="pub-hal-05846630">
+              <span class="c-year">2026</span>
+              <div>
+                <span class="c-type">Conference</span> <span class="c-venue">CSMA 2026, Giens, May 2026</span>
+                <span class="c-title">Validation of deflectometry for the characterization of elastic waves self-emitted by the advancement of crack fronts in brittle materials</span>
+                <span class="links"><a href="https://hal.science/hal-05846630">hal-05846630</a></span>
+              </div>
+            </li>
+            <li id="pub-hal-05882555">
+              <span class="c-year">2026</span>
+              <div>
+                <span class="c-type">Conference</span> <span class="c-venue">Colloque National MECAMAT « Images, Mécanique et Matériaux », Aussois, 18–23 January 2026</span>
+                <span class="c-title">Validation de la déflectométrie pour la caractérisation des ondes élastiques auto-émises par l'avancée des fronts de fissures dans les matériaux fragiles</span>
+                <span class="links"><a href="https://hal.science/hal-05882555">hal-05882555</a></span>
+              </div>
+            </li>
+            <li id="pub-hal-05882572">
+              <span class="c-year">2025</span>
+              <div>
+                <span class="c-type">Poster</span> <span class="c-venue">Workshop thématique sur la Fragmentation dynamique pour les solides, Nantes, 19–20 November 2025</span>
+                <span class="c-title">Validation of Deflectometry for Characterization of Crack-Front Self-Emitted Elastic Waves in Brittle Materials</span>
+                <span class="links"><a href="https://hal.science/hal-05882572">hal-05882572</a></span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </header>
+      <div class="detail-body">
+        <div>
+          <h4>Summary</h4>
+          <div class="summary">
+      <p>When a crack runs through a brittle solid such as PMMA, its front emits elastic waves. Their out-of-plane displacements are tiny – <b>100 to 1000 nm</b> – and evolve over microseconds, which is at or beyond the sensitivity limit of standard full-field techniques such as digital image correlation. This line of work, carried out in Wissam Saadi's PhD, develops and validates <b>grid-based deflectometry</b> to capture these wave signatures at MHz frame rates.</p>
+      <p>In deflectometry, a calibrated periodic grid is reflected by the mirror-like specimen surface and recorded by a camera. A local surface slope shifts the reflected grid lines, and the shift is amplified by the camera-to-specimen distance, so the sensitivity can be tuned without coherent lighting. The processing chain has five steps: phase extraction by windowed Fourier transform, initial estimate of the apparent displacement, iterative refinement, conversion of phases into surface slopes, and integration of the slopes into the out-of-plane displacement field with the Frankot–Chellappa algorithm. Tests on analytically deformed synthetic grids gave the operating limits of the method: the phase shift must stay within ±1.5 grid periods, and a feature must span at least 3 grid periods to be captured faithfully.</p>
+      <p>To validate the whole measurement chain against a known ground truth, a <b>photorealistic digital twin</b> of the set-up was built in Blender. It renders the grid images that the camera would record. A 10 nm Gaussian bump (1.2 mm wide, 1 m mirror distance, 1400×1400 px, 1 mm grid pitch) was first reconstructed with a 4% RMS error, without added noise (MECAMAT Aussois, CSMA Giens). The digital twin was then fed with a finite-element simulation of a dynamic TDCB fracture test in PMMA, with a crack speed of about 100 m/s. A first test was shown at the Nantes workshop. After improvement, the reconstructed field matches the finite-element reference with an RMS error of about <b>1% of the maximum displacement amplitude under realistic sensor noise</b> (Photomécanique 2026).</p>
+      <p>The next step is to use the method on instrumented TDCB tests filmed with an ultra-high-speed camera (Cordin 580, 4 MHz). The data, Blender scenes and processing scripts will be released on Zenodo.</p></div>
+          <h4 style="margin-top:18px">Key results</h4><ul><li>Complete deflectometry pipeline, from grid images to the out-of-plane displacement field</li><li>Operating limits: phase shift within ±1.5 grid periods; features spanning at least 3 periods</li><li>Blender digital twin used as a ground truth to validate the whole measurement chain</li><li>10 nm Gaussian perturbation reconstructed with 4% RMS error (no noise)</li><li>Dynamic TDCB fracture in PMMA: about 1% RMS error under realistic noise</li><li>Next: ultra-high-speed tests with a Cordin 580 camera at 4 MHz</li></ul>
+        </div>
+        
+      </div>
+    </article>
+<!-- prerendered:end --></div>
     </div>
   </section>
 </main>

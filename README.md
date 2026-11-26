@@ -21,4 +21,14 @@ The site is plain HTML/CSS/JavaScript, with no build step. Edit the files, commi
 - **News item**: add an entry to the `NEWS` list at the bottom of `index.html`.
 - After changing `assets/graphical-abstract.svg`, increase the `?v=` number where it is referenced in `index.html`, so that browsers reload it.
 
+### Copy the lists into the HTML (for search engines)
+
+The publication list, the task-page boxes and the news feed are displayed with JavaScript, from `assets/publications.js` and the `NEWS` list. A copy of the same content is also written into the HTML files, between `<!-- prerendered:start -->` and `<!-- prerendered:end -->`, so that search engines can read it. After editing publications or news, refresh that copy:
+
+```bash
+python3 tools/prerender.py
+```
+
+Do not edit the content between these markers by hand: it is overwritten. If you forget to run the script, visitors still see the up-to-date content (JavaScript replaces the copy); only search engines see the older version until the next run.
+
 Funded by the French National Research Agency (ANR).
