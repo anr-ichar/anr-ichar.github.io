@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPERFrag – ANR project</title>
+<meta name="description" content="IPERFrag: image-based assessment of a 3D hyperbolic gradient damage modelling for fragmentation in brittle solids. ANR project ANR-24-CE51-7152.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">IPER<span>Frag</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#tasks">Tasks</a>
+      <a href="#team">Team</a>
+      <a href="#publications">Publications</a>
+      <a href="#events">Events</a>
+      <a href="#tools">Tools</a>
+      <a href="#news">News</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <canvas id="cracks" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="eyebrow">ANR research project · ANR-24-CE51-7152</div>
+    <h1>IPER<em>Frag</em></h1>
+    <p class="lead">Image-based assessment of a 3D hyperbolic gradient damage modelling for fragmentation in brittle solids.</p>
+    <div class="facts">
+      <span class="chip">ANR PRC · CE51</span>
+      <span class="chip">Feb. 2025 – Jul. 2029</span>
+      <span class="chip">3 partner laboratories</span>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<main>
+  <section id="about">
+    <div class="wrap">
+      <div class="kicker">The project</div>
+      <h2>About IPERFrag</h2>
+      <div class="about-grid">
+        <div>
+          <p>Dynamic fragmentation is the fast and catastrophic break-up of a material into debris, following an impact or a material instability. It is always preceded by the dynamic propagation, branching and coalescence of cracks. <strong>Understanding and predicting</strong> the crack paths, their chronology, and the number and shapes of the fragments is still an open problem.</p>
+          <p>Phase-field models of fracture are now widely used, but they rely on a quasi-static damage regularisation and on small strains and rotations. On the experimental side, digital image correlation gives full-field measurements, but only as far as fast, well-resolved cameras allow: combining high resolution with ultra-high speed, and post-processing the fields without a model (stress reconstruction, energy balance), remain challenges.</p>
+          <p>IPERFrag combines a new <strong>3D hyperbolic gradient damage model</strong> with <strong>ultra-high-speed, full-field imaging</strong>. The model includes a damage micro-inertia, so damage propagates as a wave. This lets the project use robust finite-volume schemes and run the model in the open-source HPC code ECOGEN. In parallel, high-resolution ultra-high-speed imaging and digital image correlation capture crack–wave interactions in dynamic tests of increasing complexity, from 1D to 3D. The model is calibrated on PMMA and then tested on the other configurations, up to a 3D plate impact.</p>
+          <p><strong>Expected outcomes</strong></p>
+          <p class="horizon">Short term – for the scientific community</p>
+          <ul class="outcomes">
+            <li>An efficient, open-source computer code for 3D fragmentation, calibrated on PMMA.</li>
+            <li>A comprehensive in-situ visualisation of how fragments form, and in what order.</li>
+            <li>Quantitative full-field data on various dynamic tests, up to 3D configurations.</li>
+          </ul>
+          <p class="horizon">Medium term – socio-economic impacts</p>
+          <ul class="outcomes">
+            <li>Improved design of armour and armoured glass.</li>
+            <li>Space debris and the safety of spacecraft.</li>
+            <li>Failure of rocks and ice packs through material instability.</li>
+          </ul>
+          <p class="horizon">Long term</p>
+          <ul class="outcomes">
+            <li>Extension of the approach to gradient- and micro-inertia-enriched theories for microstructured solids in fast dynamics.</li>
+          </ul>
+        </div>
+        <aside class="keyfacts" aria-label="Key facts">
+          <dl>
+            <dt>Acronym</dt><dd>IPERFrag</dd>
+            <dt>Funding</dt><dd>ANR – AAPG 2024, PRC</dd>
+            <dt>Committee</dt><dd>CE51 – Engineering and process sciences</dd>
+            <dt>Reference</dt><dd><a href="https://anr.fr/Project-ANR-24-CE51-7152">ANR-24-CE51-7152</a></dd>
+            <dt>Start</dt><dd>February 2025</dd>
+            <dt>Duration</dt><dd>54 months</dd>
+            <dt>ANR grant</dt><dd>€526,626</dd>
+            <dt>Coordinator</dt><dd>Thomas Heuzé (IRDL)</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasks">
+    <div class="wrap">
+      <div class="kicker">Work programme</div>
+      <h2>Three tasks</h2>
+      <p class="intro">The project brings together numerical modelling, ultra-high-speed experiments and their confrontation.</p>
+      <figure class="abstract">
+        <a href="assets/graphical-abstract.svg?v=3" title="Open full size"><img src="assets/graphical-abstract.svg?v=3" alt="IPERFrag at a glance: Task 1 develops the 3D hyperbolic gradient damage model in ECOGEN, Task 2 measures dynamic fracture with ultra-high-speed full-field imaging, and both feed Task 3, which calibrates the model on PMMA and assesses its 3D fragmentation predictions." width="1200" height="720"></a>
+        <figcaption>The project at a glance. Tasks 1 and 2 run in parallel and feed Task 3. Click to enlarge.</figcaption>
+      </figure>
+      <div class="cards">
+        <article class="card">
+          <div class="task-num">01</div>
+          <h3><a href="task-1.html">Modeling &amp; simulation</a></h3>
+          <p>A 3D hyperbolic gradient damage model with damage micro-inertia, solved with finite-volume schemes and implemented in the open-source HPC code ECOGEN.</p>
+          <a class="task-link" href="task-1.html">Task page &amp; results →</a>
+          <div class="leader"><span>Task leader:</span> <a href="https://cv.hal.science/nicolas-favrie">Nicolas Favrie</a><br><span>With:</span> <a href="https://www.researchgate.net/profile/Adrien-Renaud-3">Adrien Renaud</a>, <a href="https://cv.hal.science/thomas-heuze">Thomas Heuzé</a>, Farid Handa (PhD), Kelch Ngouessi (PhD)</div>
+        </article>
+        <article class="card">
+          <div class="task-num">02</div>
+          <h3><a href="task-2.html">Full-field ultra-high speed analysis of dynamic fracture events</a></h3>
+          <p>High-resolution ultra-high-speed imaging and digital image correlation to measure crack–wave interactions in dynamic tests, from 1D to 3D.</p>
+          <a class="task-link" href="task-2.html">Task page &amp; results →</a>
+          <div class="leader"><span>Task leader:</span> <a href="https://cv.hal.science/rseghir">Rian Seghir</a><br><span>With:</span> <a href="https://cv.hal.science/thomas-heuze">Thomas Heuzé</a>, Wissam Saadi (PhD)</div>
+        </article>
+        <article class="card">
+          <div class="task-num">03</div>
+          <h3><a href="task-3.html">Calibration and assessment of the modelling against experiments</a></h3>
+          <p>Calibration of the model on PMMA data, then a blind assessment on the other configurations, up to a 3D plate impact.</p>
+          <a class="task-link" href="task-3.html">Task page &amp; results →</a>
+          <div class="leader"><span>Task leader:</span> <a href="https://cv.hal.science/thomas-heuze">Thomas Heuzé</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <div class="kicker">People</div>
+      <h2>Team</h2>
+      <h3 class="group">Principal investigator &amp; task leaders</h3>
+      <div class="people">
+        <div class="person">
+          <div class="avatar" aria-hidden="true">TH</div>
+          <div>
+            <h3>Thomas Heuzé</h3>
+            <div class="role">Principal investigator · Task 3 leader · Involved in Tasks 1 &amp; 2</div>
+            <p>Professor, Bretagne INP – ENIB, Institut de Recherche Dupuy de Lôme (IRDL, UMR CNRS 6027).</p>
+            <a href="https://cv.hal.science/thomas-heuze">HAL profile</a>
+          </div>
+        </div>
+        <div class="person">
+          <div class="avatar" aria-hidden="true">NF</div>
+          <div>
+            <h3>Nicolas Favrie</h3>
+            <div class="role">Task 1 leader</div>
+            <p>IUSTI, Aix-Marseille Université.</p>
+            <a href="https://cv.hal.science/nicolas-favrie">HAL profile</a>
+          </div>
+        </div>
+        <div class="person">
+          <div class="avatar" aria-hidden="true">RS</div>
+          <div>
+            <h3>Rian Seghir</h3>
+            <div class="role">Task 2 leader</div>
+            <p>CNRS researcher, Institut de Recherche en Génie Civil et Mécanique (GeM), Nantes.</p>
+            <a href="https://cv.hal.science/rseghir">HAL profile</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group">Researchers</h3>
+      <div class="people">
+        <div class="person">
+          <div class="avatar" aria-hidden="true">AR</div>
+          <div>
+            <h3>Adrien Renaud</h3>
+            <div class="role">Task 1 · Modeling &amp; simulation</div>
+            <p>Associate professor (Maître de conférences), IUSTI, Aix-Marseille Université.</p>
+            <a href="https://www.researchgate.net/profile/Adrien-Renaud-3">ResearchGate profile</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group">PhD students</h3>
+      <div class="people">
+        <div class="person">
+          <div class="avatar" aria-hidden="true">FH</div>
+          <div>
+            <h3>Farid Handa</h3>
+            <div class="role">PhD student since Oct. 2025 · Task 1</div>
+            <p>IUSTI, Aix-Marseille Université.</p>
+            <p class="thesis"><i>Modelling and numerical simulation of gradient damage at finite strain, and extension to solid–fluid multiphase models</i></p>
+            <p>Supervisor: N. Favrie · Co-supervisor: T. Heuzé</p>
+          </div>
+        </div>
+        <div class="person">
+          <div class="avatar" aria-hidden="true">WS</div>
+          <div>
+            <h3>Wissam Saadi</h3>
+            <div class="role">PhD student since Oct. 2025 · Task 2</div>
+            <p>IRDL, Bretagne INP · hosted at GeM, Nantes.</p>
+            <p class="thesis"><i>Quantitative analysis of the interaction between waves and dynamic crack propagation in brittle solids using high-resolution ultra-high-speed imaging</i></p>
+            <p>Supervisor: T. Heuzé · Co-supervisor: R. Seghir</p>
+          </div>
+        </div>
+        <div class="person">
+          <div class="avatar" aria-hidden="true">KN</div>
+          <div>
+            <h3>Kelch Ngouessi</h3>
+            <div class="role">PhD student since Oct. 2026 · Task 1</div>
+            <p>IUSTI, Aix-Marseille Université.</p>
+            <p class="thesis"><i>Modelling the mechanical behaviour of porous media under shock: development of implicit and variational solvers for the treatment of source terms</i></p>
+            <p>Supervisor: N. Favrie · Co-supervisor: T. Heuzé</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group">Partner laboratories</h3>
+      <div class="labs">
+        <a class="lab" href="https://www.irdl.fr/">
+          <div class="lab-logo"><img src="assets/irdl-logo.svg" alt="IRDL logo"></div>
+          <b>IRDL</b>
+          <span>Institut de Recherche Dupuy de Lôme, UMR CNRS 6027 · Brest</span>
+          <em>irdl.fr →</em>
+        </a>
+        <a class="lab" href="https://iusti.cnrs.fr/">
+          <div class="lab-logo"><img src="assets/iusti-logo.png" alt="IUSTI logo" class="rounded"></div>
+          <b>IUSTI</b>
+          <span>Aix-Marseille Université, CNRS · Marseille</span>
+          <em>iusti.cnrs.fr →</em>
+        </a>
+        <a class="lab" href="https://gem.ec-nantes.fr/">
+          <div class="lab-logo"><img src="assets/gem-logo.png" alt="GeM logo"></div>
+          <b>GeM</b>
+          <span>Institut de Recherche en Génie Civil et Mécanique, UMR CNRS 6183 · Nantes</span>
+          <em>gem.ec-nantes.fr →</em>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="wrap">
+      <div class="kicker">Output</div>
+      <h2>Publications</h2>
+      <p class="intro">First results of the project, deposited in the HAL open archive.</p>
+      <ul class="pubs" id="pubs"></ul>
+      <p class="more"><a href="https://hal.science/search/index/?q=anrProjectReference_s%3A%22ANR-24-CE51-7152%22">See all IPERFrag documents on HAL →</a></p>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <div class="kicker">Meetings</div>
+      <h2>Events</h2>
+      <p class="intro">Workshops and meetings organised by the IPERFrag partners.</p>
+      <article class="event">
+        <div class="event-date" aria-hidden="true">
+          <span class="d">19–20</span><span class="m">Nov</span><span class="y">2025</span>
+        </div>
+        <div class="event-body">
+          <span class="tag">Workshop · Nantes</span>
+          <h3>Workshop on dynamic fragmentation of solids</h3>
+          <p class="event-where">École Centrale de Nantes, hosted by GeM · 19–20 November 2025</p>
+          <p>Two days of talks on dynamic fragmentation, from experiments to simulations: why the problem matters in physics and industry, how fracture mechanics can model it, and which numerical methods work in dynamic settings. About twelve French-speaking specialists each gave a 35-minute talk, followed by poster sessions, a visit of the experimental facilities and a discussion on benchmarks.</p>
+          <p class="event-meta"><b>Scientific organisers:</b> Rian Seghir, Nicolas Favrie, Thomas Heuzé</p>
+          <p class="event-meta"><b>Speakers:</b> G. Molnar (LaMCoS), C. Maurini (Institut d'Alembert), N. Moës (UCLouvain), G. Anciaux (EPFL), J. Réthoré (GeM) &amp; A. Renaud (IUSTI), Y. Even (Naval Group), F. Tholin (ONERA), C. Czarnota (LEM3), S. El Mai (CEA-Gramat), J. Girardot (I2M), P. Forquin (3SR), G. Besnard (CEA)</p>
+          <div class="event-links">
+            <a class="btn" href="docs/Workshop_Fragmentation_Nantes_19-20Nov2025_programme.pdf">Programme &amp; abstracts (PDF, 0.8 MB)</a>
+            <a class="btn btn-ghost" href="https://hal.science/hal-05882572">IPERFrag poster on HAL</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="kicker">Open science</div>
+      <h2>Tools &amp; libraries</h2>
+      <div class="card tool">
+        <div>
+          <h3 style="margin-top:0">ECOGEN</h3>
+          <p style="margin:0">Open-source computational platform for multiphase, compressible and multiphysics flows. The IPERFrag damage model is implemented in ECOGEN and will be released as free software.</p>
+        </div>
+        <a class="btn" href="https://github.com/code-mphi/ECOGEN">ECOGEN on GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<aside class="feed" id="news" aria-label="Recent news">
+  <div class="feed-inner">
+    <div class="kicker">News</div>
+    <h2 class="feed-title">Recent posts</h2>
+    <ol class="posts" id="posts"></ol>
+  </div>
+</aside>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="funding">
+      <a class="anr-logo" href="https://anr.fr/Project-ANR-24-CE51-7152" aria-label="ANR project page">
+        <img src="assets/anr-logo.png" alt="Agence Nationale de la Recherche" width="260" height="67">
+      </a>
+      <p>This work is supported by the French National Research Agency (Agence Nationale de la Recherche, ANR) under the project IPERFrag, grant ANR-24-CE51-7152.</p>
+    </div>
+    <div class="legal">© 2025–2029 IPERFrag consortium · IRDL · IUSTI · GeM</div>
+  </div>
+</footer>
+
+<script src="assets/publications.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/fragments.js"></script>
+<script>
+  renderPublicationList(document.getElementById("pubs"));
+
+  // ---------- News feed (add new posts at the top; date = YYYY-MM-DD) ----------
+  const NEWS = [
+    {
+      date: "2026-11-26", tag: "HAL",
+      title: "Two new deposits on HAL",
+      text: "Wissam Saadi's poster at the Nantes fragmentation workshop and his MECAMAT Aussois communication are now in open access.",
+      link: "https://hal.science/search/index/?q=anrProjectReference_s%3A%22ANR-24-CE51-7152%22", linkText: "IPERFrag on HAL"
+    },
+    {
+      date: "2026-10-26", tag: "Conference",
+      title: "IPERFrag at Photomécanique 2026, Paris",
+      text: "Wissam Saadi presents the digital-twin validation of deflectometry for nanometric wave measurement in dynamic fracture (ENSAM Paris, 26–29 October).",
+      link: "task-2.html#saadi-deflectometry", linkText: "Task 2 details"
+    },
+    {
+      date: "2026-10-01", tag: "Team",
+      title: "Kelch Ngouessi starts his PhD at IUSTI",
+      text: "He joins Task 1 to work on the mechanical behaviour of porous media under shock, developing implicit and variational solvers for the source terms. Supervised by N. Favrie, co-supervised by T. Heuzé.",
+      link: "#team", linkText: "Team"
+    },
+    {
+      date: "2026-07-24", tag: "Paper",
+      title: "First IPERFrag journal paper in JMPS",
+      text: "An Eulerian hyperbolic formulation of gradient damage for dynamic brittle fracture at finite strain — F. Handa, N. Favrie, A. Renaud, T. Heuzé.",
+      link: "https://doi.org/10.1016/j.jmps.2026.106787", linkText: "Read the paper"
+    },
+    {
+      date: "2026-05-18", tag: "Conference",
+      title: "IPERFrag at CSMA 2026, Giens",
+      text: "Wissam Saadi presents the validation of deflectometry for measuring the elastic waves emitted by advancing crack fronts.",
+      link: "https://hal.science/hal-05846630", linkText: "hal-05846630"
+    },
+    {
+      date: "2026-01-18", tag: "Conference",
+      title: "MECAMAT Aussois 2026 – Images, Mechanics and Materials",
+      text: "Wissam Saadi competes for the MECAMAT poster prize with his work on deflectometry and crack-front elastic waves in PMMA.",
+      link: "https://hal.science/hal-05882555", linkText: "hal-05882555"
+    },
+    {
+      date: "2025-11-19", tag: "Event",
+      title: "Workshop on dynamic fragmentation of solids, Nantes",
+      text: "Two days at École Centrale de Nantes, hosted by GeM and co-organised by R. Seghir, N. Favrie and T. Heuzé, with about twelve invited talks. A. Renaud and J. Réthoré presented non-elliptic damage formulations, and W. Saadi a poster.",
+      link: "docs/Workshop_Fragmentation_Nantes_19-20Nov2025_programme.pdf", linkText: "Programme (PDF)",
+      link2: "#events", linkText2: "Event page"
+    },
+    {
+      date: "2025-10-01", tag: "Team",
+      title: "Wissam Saadi starts his PhD at IRDL",
+      text: "Hosted at GeM in Nantes, he joins Task 2 and uses high-resolution ultra-high-speed imaging to quantify how waves interact with dynamic crack propagation in brittle solids. Supervised by T. Heuzé, co-supervised by R. Seghir.",
+      link: "#team", linkText: "Team"
+    },
+    {
+      date: "2025-10-01", tag: "Team",
+      title: "Farid Handa starts his PhD at IUSTI",
+      text: "He joins Task 1 to work on gradient damage at finite strain, its numerical simulation and its extension to solid–fluid multiphase models. Supervised by N. Favrie, co-supervised by T. Heuzé.",
+      link: "#team", linkText: "Team"
+    },
+    {
+      date: "2025-08-25", tag: "Conference",
+      title: "26th French Congress of Mechanics (CFM 2025), Metz",
+      text: "Hyperbolic gradient damage formulation for finite-volume simulation of dynamic brittle fracture — A. Renaud, N. Favrie, D. Kondo, T. Heuzé.",
+      link: "https://hal.science/hal-05313007", linkText: "hal-05313007"
+    },
+    {
+      date: "2025-02-01", tag: "Project",
+      title: "IPERFrag starts",
+      text: "The ANR project ANR-24-CE51-7152 starts for 54 months, bringing together IRDL, IUSTI and GeM.",
+      link: "https://anr.fr/Project-ANR-24-CE51-7152", linkText: "ANR project page"
+    }
+  ];
+  const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  document.getElementById("posts").innerHTML = NEWS
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .map(n => `
+      <li class="post">
+        <time datetime="${n.date}">${fmtDate(n.date)}</time><span class="ptag">${esc(n.tag)}</span>
+        <h3>${esc(n.title)}</h3>
+        <p>${esc(n.text)}</p>
+        ${n.link ? `<a href="${n.link}">${esc(n.linkText || "More")} →</a>` : ""}
+        ${n.link2 ? `&nbsp;·&nbsp;<a href="${n.link2}">${esc(n.linkText2 || "More")} →</a>` : ""}
+      </li>`).join("");
+</script>
+</body>
+</html>

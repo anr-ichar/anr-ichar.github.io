@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task 3 – IPERFrag</title>
+<meta name="description" content="IPERFrag, Task 3: Calibration and assessment of the modelling against experiments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">IPER<span>Frag</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html#about">About</a>
+      <a href="index.html#tasks">Tasks</a>
+      <a href="index.html#team">Team</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#events">Events</a>
+      <a href="index.html#tools">Tools</a>
+      <a href="index.html#news">News</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero compact" id="top">
+  <canvas id="cracks" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">IPERFrag</a> › <a href="index.html#tasks">Work programme</a> › Task 3</div>
+    <h1><span class="num">Task 03</span><br>Calibration and assessment of the modelling against experiments</h1>
+    <div class="facts">
+      <span class="chip">Task leader: <a href="https://cv.hal.science/thomas-heuze">Thomas Heuzé</a></span>
+      <span class="chip">IRDL, Bretagne INP</span>
+      <span class="chip">Status: not started yet</span>
+    </div>
+  </div>
+</div>
+
+<div class="task-tabs" role="navigation" aria-label="Tasks">
+  <div class="wrap">
+      <a href="task-1.html">Task 1 · Modeling</a>
+      <a href="task-2.html">Task 2 · Imaging</a>
+      <a href="task-3.html" aria-current="page">Task 3 · Assessment</a>
+  </div>
+</div>
+
+<main>
+  <section id="objectives">
+    <div class="wrap">
+      <div class="kicker">Objectives</div>
+      <h2>What this task does</h2>
+      <div class="task-grid">
+        <div>
+          <!-- Edit the description of the task below (one <p> per paragraph) -->
+          <p class="status-note"><strong>Not started yet.</strong> This task begins once the 3D solver of Task 1 and the first full-field data of Task 2 are available.</p>
+          <p>This task brings the model of Task 1 and the measurements of Task 2 together. Its goal is to check whether the hyperbolic gradient damage model, run in 3D in ECOGEN, predicts dynamic fragmentation quantitatively: the crack paths, their chronology, and the number and shapes of the fragments.</p>
+          <p><strong>Task 3.1 – Model calibration from full-field measurements.</strong> The model is calibrated on PMMA step by step, rather than on all tests at once. Quasi-static tensile tests first give the elastic parameters, the damage threshold and the weight of the damage gradient. Spalling tests at several loading rates then give orders of magnitude for the damage micro-inertia and viscosity. This is the central question of the project: the micro-inertia makes the size of the process zone depend on the loading rate, as observed in experiments. Finally, full-field data from the 2D tests – non-monotonic crack propagation in TDCB specimens and crack branching in single-cleavage drilled compression (SCDC) specimens – refine the identification, in particular how damage affects the hydrostatic and deviatoric parts of the energy.</p>
+          <p><strong>Task 3.2 – Assessment on challenging 2D and 3D cases.</strong> The two 2D tests allow the model to be calibrated on one and to predict the other, judging the fracture kinetics, crack paths and branching. Truly 3D fragmentation tests then follow: out-of-plane impacts on PMMA plates with a gas gun at GeM, with full-field measurements on the back face. They are simulated in ECOGEN on HPC resources <strong>without any calibration on these tests</strong>, to assess the predictive capability of the model, in particular the chronology of fragment formation.</p>
+        </div>
+        <aside class="members" aria-label="People">
+          <h3>People</h3>
+          <ul>
+            <li><a href="https://cv.hal.science/thomas-heuze">Thomas Heuzé</a><span>Task leader, IRDL, Bretagne INP</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="wrap">
+      <div class="kicker">Publications &amp; results</div>
+      <h2>Published work</h2>
+      <p class="intro">Each box details one publication, or a set of related publications, of this task.</p>
+      <!-- The boxes are generated from assets/publications.js: fill in "summary", "keyResults" and "figure" there. -->
+      <div class="details" id="details"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="funding">
+      <a class="anr-logo" href="https://anr.fr/Project-ANR-24-CE51-7152" aria-label="ANR project page">
+        <img src="assets/anr-logo.png" alt="Agence Nationale de la Recherche" width="260" height="67">
+      </a>
+      <p>This work is supported by the French National Research Agency (Agence Nationale de la Recherche, ANR) under the project IPERFrag, grant ANR-24-CE51-7152.</p>
+    </div>
+    <div class="legal">© 2025–2029 IPERFrag consortium · IRDL · IUSTI · GeM</div>
+  </div>
+</footer>
+
+<script src="assets/publications.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/fragments.js"></script>
+<script>renderTaskDetails(document.getElementById("details"), 3);</script>
+</body>
+</html>
