@@ -47,6 +47,19 @@ function detailBody(d) {
           ${results.length ? `<h4 style="margin-top:18px">Key results</h4><ul>${results.map(r => `<li>${r}</li>`).join("")}</ul>` : ""}
         </div>
         ${fig ? `<figure><img src="${esc(fig.src)}" alt="${esc(fig.caption || "")}">${fig.caption ? `<figcaption>${fig.caption}</figcaption>` : ""}</figure>` : ""}
+      </div>${wideFigures(d)}`;
+}
+
+// Wide figures shown full width under the summary (field `figures`); click opens full size
+function wideFigures(d) {
+  const figs = (d.figures || []).filter(f => f && f.src);
+  if (!figs.length) return "";
+  return `
+      <div class="detail-figures">${figs.map(f => `
+        <figure>
+          <a href="${esc(f.src)}" title="Open full size"><img src="${esc(f.src)}" alt="${esc(f.alt || f.caption || "")}" loading="lazy"></a>
+          ${f.caption ? `<figcaption>${f.caption}</figcaption>` : ""}
+        </figure>`).join("")}
       </div>`;
 }
 

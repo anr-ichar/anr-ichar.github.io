@@ -153,6 +153,20 @@ def detail_body(d):
           {results_html}
         </div>
         {fig_html}
+      </div>{wide_figures(d)}'''
+
+
+def wide_figures(d):
+    figs = [f for f in (d.get("figures") or []) if f and f.get("src")]
+    if not figs:
+        return ""
+    items = "".join(f'''
+        <figure>
+          <a href="{esc(f["src"])}" title="Open full size"><img src="{esc(f["src"])}" alt="{esc(f.get("alt") or f.get("caption") or "")}" loading="lazy"></a>
+          {f"<figcaption>{f['caption']}</figcaption>" if f.get("caption") else ""}
+        </figure>''' for f in figs)
+    return f'''
+      <div class="detail-figures">{items}
       </div>'''
 
 
