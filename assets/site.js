@@ -136,3 +136,13 @@ function renderTaskDetails(el, task) {
   });
   nav.addEventListener("click", e => { if (e.target.tagName === "A") nav.classList.remove("open"); });
 })();
+
+// Site-wide view counter (GoatCounter, no cookies). Hidden if the service cannot be reached.
+(function () {
+  const el = document.getElementById("views");
+  if (!el || !window.fetch || /^(localhost|127\.)/.test(location.hostname)) return;
+  fetch("https://anr-iperfrag.goatcounter.com/counter/TOTAL.json")
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => { el.textContent = ` · ${d.count} views`; el.hidden = false; })
+    .catch(() => {});
+})();
