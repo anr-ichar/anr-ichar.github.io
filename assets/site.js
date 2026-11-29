@@ -138,11 +138,21 @@ function renderTaskDetails(el, task) {
 })();
 
 // Site-wide view counter (GoatCounter, no cookies). Hidden if the service cannot be reached.
+// GoatCounter's own "TOTAL" counter stayed at 0, so the total is also computed as the sum of
+// the counters of the site's pages; the larger of the two is shown.
+// When adding a page to the site, add its path to PAGES.
 (function () {
   const el = document.getElementById("views");
   if (!el || !window.fetch || /^(localhost|127\.)/.test(location.hostname)) return;
-  fetch("https://anr-iperfrag.goatcounter.com/counter/TOTAL.json")
-    .then(r => r.ok ? r.json() : Promise.reject())
-    .then(d => { el.textContent = ` · ${d.count} views`; el.hidden = false; })
-    .catch(() => {});
+  const PAGES = ["/", "/index.html", "/task-1.html", "/task-2.html", "/task-3.html", "/join.html"];
+  const count = path => fetch("https://anr-iperfrag.goatcounter.com/counter/" + encodeURIComponent(path) + ".json")
+    .then(r => r.ok ? r.json() : { count: "0" })
+    .then(d => parseInt(String(d.count).replace(/\D/g, ""), 10) || 0)
+    .catch(() => 0);
+  Promise.all([count("TOTAL"), ...PAGES.map(count)]).then(([total, ...pages]) => {
+    const n = Math.max(total, pages.reduce((a, b) => a + b, 0));
+    if (!n) return;
+    el.textContent = ` · ${n.toLocaleString("en-GB")} views`;
+    el.hidden = false;
+  });
 })();
