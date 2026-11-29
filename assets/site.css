@@ -51,7 +51,6 @@ nav a:hover { color: var(--ink); }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; background: var(--hero-bg); color: var(--hero-ink); overflow: hidden; border-bottom: 1px solid var(--line); }
-.hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero .wrap { position: relative; padding-top: 88px; padding-bottom: 80px; }
 .eyebrow { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--hero-muted); }
 .hero h1 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600;
@@ -303,3 +302,8 @@ footer { padding: 48px 0 56px; background: var(--surface); border-top: 1px solid
 .footer-share img { width: 96px; height: 96px; display: block; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 4px; }
 .footer-share p { margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
 .footer-share strong { color: var(--ink); }
+/* Compact page header: the fragmented disc of the logo on the right */
+.hero-disc { position: absolute; top: 50%; transform: translateY(-50%); right: max(16px, calc((100vw - var(--maxw)) / 2 + 16px));
+  height: 84%; max-height: 300px; width: auto; pointer-events: none; }
+@media (max-width: 860px) { .hero-disc { height: 62%; right: -24px; opacity: .22; } }
+@media (min-width: 861px) { .hero.compact .wrap > * { max-width: calc(100% - 270px); } }

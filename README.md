@@ -9,7 +9,7 @@ Published with GitHub Pages at https://anr-iperfrag.github.io
 - `index.html` – home page (about, work programme, team, publications, events, tools, news feed)
 - `task-1.html`, `task-2.html`, `task-3.html` – one page per task, with a detailed box per publication
 - `assets/publications.js` – the list of publications and their summaries (feeds the home page and the task pages)
-- `assets/site.css`, `assets/site.js`, `assets/fragments.js` – styles and scripts
+- `assets/site.css`, `assets/site.js` – styles and scripts
 - `assets/graphical-abstract.svg` – graphical abstract of the project
 - `assets/logo/` – project logo (`iperfrag-logo.svg`), favicons and the image shown when the site is shared (`iperfrag-share.png`). The source files of the logo are kept outside the site.
 - `docs/` – documents offered for download (workshop programme, internship offer, `IPERFrag_media_kit.zip` with the logo and QR codes)
