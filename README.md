@@ -11,6 +11,7 @@ Published with GitHub Pages at https://anr-iperfrag.github.io
 - `assets/publications.js` – the list of publications and their summaries (feeds the home page and the task pages)
 - `assets/site.css`, `assets/site.js`, `assets/fragments.js` – styles and scripts
 - `assets/graphical-abstract.svg` – graphical abstract of the project
+- `assets/logo/` – project logo (`iperfrag-logo.svg`), favicons and the image shown when the site is shared (`iperfrag-share.png`). The source files of the logo are kept outside the site.
 - `docs/` – documents offered for download (e.g. workshop programme)
 
 ## Updating the site
