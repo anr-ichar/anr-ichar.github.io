@@ -40,12 +40,12 @@ const PUBLICATIONS = [
       {
         src: "assets/DtD_sigma_snapshots_shear.png",
         alt: "Homogeneous shear test: stress and damage profiles at four instants, showing damage localizing into regularly spaced bands",
-        caption: "<b>Homogeneous shear test.</b> Snapshots, at four instants, of the stress <i class='m'>σ</i> (top) and of the damage <i class='m'>D</i> with the auxiliary damage field <i class='m'>D̃</i> (bottom) along the 5&nbsp;mm domain. Damage first grows uniformly, then localizes into several regularly spaced bands while the stress relaxes. <i class='m'>D</i> and <i class='m'>D̃</i> remain superimposed."
+        caption: "<b>Homogeneous shear test.</b> Snapshots, at four instants, of the stress <i class='math'>σ</i> (top) and of the damage <i class='math'>D</i> with the auxiliary damage field <i class='math'>D̃</i> (bottom) along the 5&nbsp;mm domain. Damage first grows uniformly, then localizes into several regularly spaced bands while the stress relaxes. <i class='math'>D</i> and <i class='math'>D̃</i> remain superimposed."
       },
       {
         src: "assets/DtD_sigma_snapshots_spal.png",
         alt: "Dynamic spallation test: stress and damage profiles at four instants, showing damage localizing into a single spall plane",
-        caption: "<b>Dynamic spallation test.</b> A compressive pulse travels through the domain (a, b). Its reflection creates a tensile zone (c), where damage localizes into a single spall plane, near <i class='m'>x</i>&nbsp;≈&nbsp;3.3&nbsp;mm (d). Top: stress <i class='m'>σ</i>; bottom: damage <i class='m'>D</i> and auxiliary field <i class='m'>D̃</i>."
+        caption: "<b>Dynamic spallation test.</b> A compressive pulse travels through the domain (a, b). Its reflection creates a tensile zone (c), where damage localizes into a single spall plane, near <i class='math'>x</i>&nbsp;≈&nbsp;3.3&nbsp;mm (d). Top: stress <i class='math'>σ</i>; bottom: damage <i class='math'>D</i> and auxiliary field <i class='math'>D̃</i>."
       }
     ]
   },

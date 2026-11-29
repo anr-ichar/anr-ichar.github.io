@@ -259,4 +259,23 @@ footer { padding: 48px 0 56px; background: var(--surface); border-top: 1px solid
 .detail-figures figure { margin: 0; }
 .detail-figures img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 .detail-figures figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
-.m { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-size: 1.08em; }
+.math { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-size: 1.08em; }
+/* Join us page: one card per open position */
+.job { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; margin-bottom: 28px; }
+.job-head { background: var(--surface); padding: 22px 24px; border-bottom: 1px solid var(--line); }
+.job-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.job .tag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; background: #fff; }
+.job .tag.open { color: #1f7a3d; border-color: #b9dfc5; background: #eef8f1; }
+.job h3 { font-size: 20px; line-height: 1.35; margin: 10px 0 14px; }
+.job-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; margin: 0; font-size: 14px; }
+.job-facts dt { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.job-facts dd { margin: 2px 0 0; }
+@media (max-width: 760px) { .job-facts { grid-template-columns: 1fr; } }
+.job-body { padding: 22px 24px; }
+.job-body h4 { margin: 18px 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.job-body h4:first-child { margin-top: 0; }
+.job-body p { margin: 0 0 10px; }
+.job-body ul { margin: 0 0 10px; padding-left: 20px; }
+.job-phd { background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 6px; padding: 10px 14px; margin-top: 14px !important; }
+.job .actions { margin-top: 18px; }
