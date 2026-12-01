@@ -315,6 +315,6 @@ footer { padding: 48px 0 56px; background: var(--surface); border-top: 1px solid
 
 
 .hero-logo {
-  border-radius: 10px;      /* 10 px, comme les cartes du site */
+  border-radius: 20px;      /* 10 px, comme les cartes du site */
   border: 1px solid var(--line);      /* optionnel : fine bordure comme les figures */
 }
