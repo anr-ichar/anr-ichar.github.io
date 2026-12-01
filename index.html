@@ -101,31 +101,61 @@
       <h2>About IChar</h2>
       <div class="about-grid">
         <div>
-          <p>When a polycrystalline material is pulled in tension, it invariably breaks after a relatively small strain (up to 40&nbsp;% for the more ductile). However, under some experimental conditions the material may exhibit an extremely large (&gt;400&nbsp;%) neck-free elongation prior to failure: this falls within the definition of <strong>superplasticity</strong>. Depending on the context, the outcome can be highly beneficial — e.g. in <strong>superplastic forming</strong> (<abbr title="superplastic forming">SPF</abbr>), where complex shaping is desired — or dramatic for structural safety, if it promotes plastic instabilities leading to localised extreme plastic flows and the brutal ruin of the structure.</p>
-          <p>Under quasi-static, constant thermo-mechanical conditions (ε̇ &lt; 10<sup>−2</sup> s<sup>−1</sup>, T &gt; 0.5 T<sub>m</sub>), the dominant flow mechanism is commonly accepted to be <strong>grain boundary sliding</strong> (<abbr title="grain boundary sliding">GBS</abbr>), promoted when the grain size is small.</p>
-          <p>At very high strain rates — especially under shock or impact — severe shear deformation, high hydrostatic pressure and self-heating induce sub-micron grain refinement through nucleation-type <strong>dynamic recrystallisation</strong> (<abbr title="dynamic recrystallisation">DRX</abbr>) mechanisms. Superplastic flow can then be triggered as a by-product: strain-induced grain refinement combined with promoted superplastic sliding may lead to a self-catalytic extreme solid-state flow. Simultaneously, adiabatic self-heating promotes competing recovery mechanisms and grain growth, but also thermal softening. The material is therefore subjected to competing driving forces of different natures, acting at different scales, softening and stiffening it in a strongly coupled and unpredictable way.</p>
-          <p>IPERFrag combines a new <strong>3D hyperbolic gradient damage model</strong> with <strong>ultra-high-speed, full-field imaging</strong>. The model includes a damage micro-inertia, so damage propagates as a wave. This lets the project use robust finite-volume schemes and run the model in the open-source HPC code ECOGEN. In parallel, high-resolution ultra-high-speed imaging and digital image correlation capture crack–wave interactions in dynamic tests of increasing complexity, from 1D to 3D. The model is calibrated on PMMA and then tested on the other configurations, up to a 3D plate impact.</p>
+          <p>When a polycrystalline material is pulled in tension, it invariably breaks after a relatively 
+            small strain (up to 40&nbsp;% for the more ductile). However, under some experimental conditions 
+            the material may exhibit an extremely large (&gt;400&nbsp;%) neck-free elongation prior to 
+            failure: this falls within the definition of <strong>superplasticity</strong>. Depending on the 
+            context, the outcome can be highly beneficial — e.g. in <strong>superplastic forming</strong> 
+            (<abbr title="superplastic forming">SPF</abbr>), where complex shaping is desired — or dramatic 
+            for structural safety, if it promotes plastic instabilities leading to localised extreme plastic 
+            flows and the brutal ruin of the structure.</p> 
+            <p>Under quasi-static, constant thermo-mechanical 
+            conditions (ε̇ &lt; 10<sup>−2</sup> s<sup>−1</sup>, T &gt; 0.5 T<sub>m</sub>), the dominant flow 
+            mechanism is commonly accepted to be <strong>grain boundary sliding</strong> 
+            (<abbr title="grain boundary sliding">GBS</abbr>), promoted when the grain size is small.
+            At very high strain rates — especially under shock or impact — severe shear deformation, high hydrostatic pressure and self-heating induce 
+            sub-micron grain refinement through nucleation-type <strong>dynamic recrystallisation</strong> 
+            (<abbr title="dynamic recrystallisation">DRX</abbr>) mechanisms. Superplastic flow can then be 
+            triggered as a by-product: strain-induced <strong>grain refinement</strong> combined with 
+            promoted superplastic sliding may lead to a <strong>self-catalytic extreme solid-state flow</strong>. 
+            Simultaneously, <strong>adiabatic self-heating</strong> promotes competing recovery mechanisms 
+            and grain growth, but also thermal softening. The material is therefore subjected to competing 
+            driving forces of different natures, acting at different scales, softening and stiffening it in 
+            a strongly coupled and unpredictable way.</p>
+          <p>The IChar project aims at developing unique experimental and numerical means, based on ultra-high
+            speed full-field imaging, to analyse at the scale of the mechanisms (space and time) such a 
+            complex thermo-mechanically coupled dynamic process. The latter constitutes the underlying physics
+            of many applications of major importance such as impact cratering in planetary science or 
+            military industry, metal-working operations such as punching and machining, and a variety 
+            of dynamic processing techniques; including friction-stir welding, </strong>electro-magneto 
+            welding or forming</strong>.</p>
+          <p>It is thought that ultra-high-speed Imaging (UHS), digital image correlation (DIC) and emerging 
+            model-free inverse stress-identification method (DDI) will allow to capture super-plasticity key 
+            features under real-case loading scenarios. The later will help, on a long run, improving 
+            modelling hence enabling to optimise and widely spread within the industry, low energy consumption 
+            high-speed functionalisation, machining, forming or assembling innovative techniques.</p>
           <p><strong>Expected outcomes</strong></p>
           <p class="horizon">Short term – for the scientific community</p>
           <ul class="outcomes">
-            <li>An efficient, open-source computer code for 3D fragmentation, calibrated on PMMA.</li>
-            <li>A comprehensive in-situ visualisation of how fragments form, and in what order.</li>
-            <li>Quantitative full-field data on various dynamic tests, up to 3D configurations.</li>
+            <li>A new sample geometry and setup allowing to quantitatively capture wave/structure/material 
+              inter-actions during very high velocity impacts.</li>
+            <li>New fundamental observations and measures for better modelling material and structural 
+              instabilities in metals.</li>
+            <li>An alternative dynamic implementation of a promising model-free stress 
+              identification method for local material characterisation</li>
           </ul>
           <p class="horizon">Medium term – socio-economic impacts</p>
           <ul class="outcomes">
-            <li>Improved design of armour and armoured glass.</li>
+            <li>The addressed physics appears at least in 3 domains of applications and the provided 
+              results may establish new connections with the following industries: Material functionalisation
+              (e.g. <strong>ECAP</strong>), Solid-states and « cold-joining » processes (e.g. <strong>MPW</strong>), Structure safety (<strong>ASB</strong>)</li>
             <li>Space debris and the safety of spacecraft.</li>
             <li>Failure of rocks and ice packs through material instability.</li>
-          </ul>
-          <p class="horizon">Long term</p>
-          <ul class="outcomes">
-            <li>Extension of the approach to gradient- and micro-inertia-enriched theories for microstructured solids in fast dynamics.</li>
           </ul>
         </div>
         <aside class="keyfacts" aria-label="Key facts">
           <dl>
-            <dt>Acronym</dt><dd>icHAR</dd>
+            <dt>Acronym</dt><dd>IChar</dd>
             <dt>Funding</dt><dd>ANR – AAPG 2023, jcjc</dd>
             <dt>Committee</dt><dd>CES 08 – Matériaux métalliques et inorganiques, axe B.3</dd>
             <dt>Reference</dt><dd><a href="https://anr.fr/Project-ANR-23-CE08-0015">ANR-23-CE08-0015</a></dd>

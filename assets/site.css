@@ -15,6 +15,15 @@
   --maxw: 1280px;
 }
 
+/* ---------- Texte justifié ---------- */
+.about-grid p,
+.task-grid p,
+.detail-body .summary p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 body {
