@@ -58,25 +58,6 @@ nav a:hover { color: var(--ink); }
   nav a { padding: 12px 16px; border-top: 1px solid var(--line); }
 }
 
-.hero-media {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);  /* 2 colonnes égales → les 2 GIF côte à côte */
-  gap: 16px;                               /* espace entre les deux */
-  align-items: center;                     /* centrage vertical si hauteurs différentes */
-  width: 100%;
-  max-width: 800px;                        /* le bloc de 2 GIF ne dépasse pas 520 px */
-  justify-self: center;                    /* le bloc est centré dans la colonne de droite du hero */
-}
-.hero-gif {
-  width: 100%;        /* chaque GIF occupe toute sa colonne */
-  height: auto;       /* conserve les proportions du GIF */
-  display: block;    /* supprime le petit espace blanc sous l'image */
-  border-radius: 10px;
-  border: 1px solid var(--line);  /* même style que les cartes/figures du site */
-}
-@media (max-width: 860px) {
-  .hero-media { order: -1; max-width: 440px; margin: 0 auto; }
-}
 
 /* ---------- Sections ---------- */
 section { padding: 72px 0; border-bottom: 1px solid var(--line); }
