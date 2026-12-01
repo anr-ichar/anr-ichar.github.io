@@ -92,64 +92,7 @@
       <h2>Published work</h2>
       <p class="intro">Each box details one publication, or a set of related publications, of this task.</p>
       <!-- The boxes are generated from assets/publications.js: fill in "summary", "keyResults" and "figure" there. -->
-      <div class="details" id="details"><!-- prerendered:start -->
-    <article class="detail" id="pub-hal-05700373">
-      <header class="detail-head">
-        <div class="year">2026</div>
-        <div>
-          <span class="tag">Journal article</span>
-          <h3>An Eulerian hyperbolic formulation of gradient damage for dynamic brittle fracture at finite strain</h3>
-          <p class="authors">F. Handa, N. Favrie, A. Renaud, T. Heuzé</p>
-          <p class="venue">Journal of the Mechanics and Physics of Solids</p>
-          <div class="links"><a href="https://hal.science/hal-05700373">hal-05700373</a><a href="https://doi.org/10.1016/j.jmps.2026.106787">DOI</a></div>
-        </div>
-      </header>
-      <div class="detail-body">
-        <div>
-          <h4>Summary</h4>
-          <div class="summary">
-      <p>Brittle fracture starts at small strains, but once fragments form they undergo large rotations and motions. Describing the whole fragmentation process therefore calls for a finite-strain framework. This paper extends the hyperbolic gradient damage model of IPERFrag, previously limited to infinitesimal strains, to <b>finite strains in an Eulerian setting</b>. Working on a fixed mesh avoids remeshing when fragments separate, and makes the model directly compatible with compressible-flow and multiphase solvers.</p>
-      <p>The model relies on an <b>extended Lagrangian</b> approach. The classical elliptic damage regularization is replaced by additional evolution equations with finite propagation speeds. Information about damage then travels at a finite speed instead of instantaneously, as it does in elliptic or parabolic formulations. The resulting first-order system, with purely local source terms, suits explicit time integration and finite-volume schemes.</p>
-      <p>The reversible equations are derived from Hamilton's principle. Irreversibility is added through a thermodynamically consistent damage evolution law, so the system satisfies an energy balance and a local Clausius–Duhem inequality. The authors then establish <b>sufficient conditions for hyperbolicity</b> of the fully coupled system at finite strain, and propose a constitutive model for brittle solids that satisfies them. One-dimensional tests – tension fragmentation at constant rate, homogeneous shear and dynamic spallation – illustrate the behaviour of the model with large deformations and discontinuous initial data.</p>
-      <p>The paper lays the theoretical foundation for multidimensional fragmentation simulations, solid–fluid multiphase coupling and finite-strain plasticity within hyperbolic formulations.</p></div>
-          <h4 style="margin-top:18px">Key results</h4><ul><li>First Eulerian, finite-strain formulation of hyperbolic gradient damage for dynamic brittle fracture</li><li>Damage information propagates at finite speed – no elliptic or global solve at each time step</li><li>Energy balance and local Clausius–Duhem inequality satisfied</li><li>Sufficient hyperbolicity conditions derived, and a brittle constitutive model satisfying them</li><li>1D benchmarks: tension fragmentation, homogeneous shear, dynamic spallation</li></ul>
-        </div>
-        
-      </div>
-      <div class="detail-figures">
-        <figure>
-          <a href="assets/DtD_sigma_snapshots_shear.png" title="Open full size"><img src="assets/DtD_sigma_snapshots_shear.png" alt="Homogeneous shear test: stress and damage profiles at four instants, showing damage localizing into regularly spaced bands" loading="lazy"></a>
-          <figcaption><b>Homogeneous shear test.</b> Snapshots, at four instants, of the stress <i class='math'>σ</i> (top) and of the damage <i class='math'>D</i> with the auxiliary damage field <i class='math'>D̃</i> (bottom) along the 5&nbsp;mm domain. Damage first grows uniformly, then localizes into several regularly spaced bands while the stress relaxes. <i class='math'>D</i> and <i class='math'>D̃</i> remain superimposed.</figcaption>
-        </figure>
-        <figure>
-          <a href="assets/DtD_sigma_snapshots_spal.png" title="Open full size"><img src="assets/DtD_sigma_snapshots_spal.png" alt="Dynamic spallation test: stress and damage profiles at four instants, showing damage localizing into a single spall plane" loading="lazy"></a>
-          <figcaption><b>Dynamic spallation test.</b> A compressive pulse travels through the domain (a, b). Its reflection creates a tensile zone (c), where damage localizes into a single spall plane, near <i class='math'>x</i>&nbsp;≈&nbsp;3.3&nbsp;mm (d). Top: stress <i class='math'>σ</i>; bottom: damage <i class='math'>D</i> and auxiliary field <i class='math'>D̃</i>.</figcaption>
-        </figure>
-      </div>
-    </article>
-    <article class="detail" id="pub-hal-05313007">
-      <header class="detail-head">
-        <div class="year">2025</div>
-        <div>
-          <span class="tag">Conference</span>
-          <h3>Formulation hyperbolique de l'endommagement à gradient pour la simulation par volumes finis de la rupture fragile dynamique</h3>
-          <p class="authors">A. Renaud, N. Favrie, D. Kondo, T. Heuzé</p>
-          <p class="venue">26e Congrès Français de Mécanique, Metz, August 2025</p>
-          <div class="links"><a href="https://hal.science/hal-05313007">hal-05313007</a></div>
-        </div>
-      </header>
-      <div class="detail-body">
-        <div>
-          <h4>Summary</h4>
-          <div class="summary">
-      <p>This communication presents the <b>hyperbolic gradient damage model</b> developed in IPERFrag for the efficient explicit simulation of dynamic brittle fracture, at small strains. In classical gradient damage models, the damage evolution comes from a global minimization problem solved at every time step, which is expensive in explicit dynamics.</p>
-      <p>Following the <b>extended Lagrangian</b> method, this global problem is replaced by a set of hyperbolic equations whose source terms are purely local. The system can then be solved simply with <b>finite volumes</b>. Unilateral effects – cracks open in tension but not in compression – are introduced through a spherical/deviatoric split of the elastic energy, chosen so that the system remains hyperbolic.</p>
-      <p>The model is illustrated on a plane-strain simulation of the <b>Kalthoff–Winkler test</b>, a classical benchmark of dynamic crack propagation in an impacted pre-notched plate.</p></div>
-          <h4 style="margin-top:18px">Key results</h4><ul><li>Global minimization of gradient damage replaced by hyperbolic equations with local source terms</li><li>Straightforward finite-volume solution, suited to explicit dynamics</li><li>Tension/compression asymmetry through a spherical/deviatoric split that preserves hyperbolicity</li><li>Plane-strain simulation of the Kalthoff–Winkler test</li></ul>
-        </div>
-        
-      </div>
-    </article>
+      <div class="details" id="details"><!-- prerendered:start --><div class="empty">No publication yet for this task. Results will appear here as they are published.</div>
 <!-- prerendered:end --></div>
     </div>
   </section>

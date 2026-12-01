@@ -1,0 +1,13 @@
+ # 1. Récupérer le template dans ton dossier local
+git clone https://github.com/anr-ichar/anr-ichar.github.io site_anr
+cd site_anr
+
+# 2. Rebrancher ce dossier sur TON dépôt (créé à l'étape 1, vide de préférence)
+git remote set-url origin https://github.com/<ton-org>/<ton-org>.github.io.git
+
+# 3. Vérifier que la branche s'appelle bien "main", puis pousser
+git branch -M main
+git push -u origin main
+
+
+python3 tools/prerender.py
