@@ -64,7 +64,7 @@ nav a:hover { color: var(--ink); }
   gap: 16px;                               /* espace entre les deux */
   align-items: center;                     /* centrage vertical si hauteurs différentes */
   width: 100%;
-  max-width: 520px;                        /* le bloc de 2 GIF ne dépasse pas 520 px */
+  max-width: 800px;                        /* le bloc de 2 GIF ne dépasse pas 520 px */
   justify-self: center;                    /* le bloc est centré dans la colonne de droite du hero */
 }
 .hero-gif {
