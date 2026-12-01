@@ -1,8 +1,8 @@
-# IPERFrag – project website
+# IChar – project website
 
-Website of the ANR project **IPERFrag** (ANR-24-CE51-7152): *Image-based assessment of a 3D hyperbolic gradient damage modelling for fragmentation in brittle solids*.
+Website of the ANR project **IChar** (ANR-23-CE08-0015): *Image-based Characterisation of extreme dynamic solid-state flows*.
 
-Published with GitHub Pages at https://anr-iperfrag.github.io
+Published with GitHub Pages at https://anr-ichar.github.io
 
 ## Structure
 
@@ -11,7 +11,7 @@ Published with GitHub Pages at https://anr-iperfrag.github.io
 - `assets/publications.js` – the list of publications and their summaries (feeds the home page and the task pages)
 - `assets/site.css`, `assets/site.js` – styles and scripts
 - `assets/graphical-abstract.svg` – graphical abstract of the project
-- `assets/logo/` – project logo (`iperfrag-logo.svg`), favicons and the image shown when the site is shared (`iperfrag-share.png`). The source files of the logo are kept outside the site.
+- `assets/logo/` – project logo (`IChar-share.png`), favicons and the image shown when the site is shared (`iperfrag-share.png`). The source files of the logo are kept outside the site.
 - `docs/` – documents offered for download (workshop programme, internship offer, `IPERFrag_media_kit.zip` with the logo and QR codes)
 
 ## Updating the site
