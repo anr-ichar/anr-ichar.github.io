@@ -11,3 +11,8 @@ git push -u origin main
 
 
 python3 tools/prerender.py
+
+
+git add -A
+git commit -m "Mise à jour publication / actus"
+git push

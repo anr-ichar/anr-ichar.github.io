@@ -4,29 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Task 1 – Design of a magnetically-driven model impact test experiment | IChar</title>
-<meta name="description" content="IPERFrag Task 1: hyperbolic gradient damage model with damage micro-inertia, Eulerian and Lagrangian formulations, and 3D finite-volume implementation in ECOGEN for dynamic fracture and fragmentation.">
-<meta name="keywords" content="IPERFrag, dynamic fragmentation, brittle fracture, dynamic fracture, crack branching, gradient damage, phase-field, hyperbolic model, finite volumes, ECOGEN, ultra-high-speed imaging, digital image correlation, deflectometry, PMMA, ANR">
-<link rel="canonical" href="https://anr-iperfrag.github.io/task-1.html">
+<meta name="description" content="IChar Task 1: Design of a magnetically-driven model impact test experiment">
+<link rel="canonical" href="https://anr-ichar.github.io/URL_DE_LA_PAGE">
+
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="IPERFrag">
-<meta property="og:title" content="Task 1 – Modelling and simulation of dynamic brittle fracture | IPERFrag">
-<meta property="og:description" content="IPERFrag Task 1: hyperbolic gradient damage model with damage micro-inertia, Eulerian and Lagrangian formulations, and 3D finite-volume implementation in ECOGEN for dynamic fracture and fragmentation.">
-<meta property="og:url" content="https://anr-iperfrag.github.io/task-1.html">
-<meta property="og:image" content="https://anr-iperfrag.github.io/assets/logo/iperfrag-share.png">
+<meta property="og:site_name" content="IChar">
+<meta property="og:title" content="Task 1 – Design of a magnetically-driven model impact test experiment | IChar">
+<meta property="og:description" content="IChar Task 1: Design of a magnetically-driven model impact test experiment">
+<meta property="og:url" content="https://anr-ichar.github.io/URL_DE_LA_PAGE">
+<meta property="og:image" content="https://anr-ichar.github.io/assets/logo/IChar-share.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="assets/logo/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+
+<link rel="icon" href="assets/logo/IChar-share.png" type="image/svg+xml">
+<link rel="icon" href="assets/logo/IChar-share.png" type="image/png" sizes="32x32">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo/favicon.svg" alt="" width="26" height="26">IPER<span>Frag</span></a>
+    <a class="brand" href="index.html"><img src="assets/logo/IChar-share.png" alt="" width="26" height="26">IChar</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav">
       <a href="index.html#about">About</a>
@@ -41,23 +42,25 @@
   </div>
 </header>
 
-<div class="hero compact" id="top">
-  <img class="hero-disc" src="assets/logo/iperfrag-disc.svg" alt="" aria-hidden="true" width="262" height="262">
-  <div class="wrap">
-    <div class="crumbs"><a href="index.html">IPERFrag</a> › <a href="index.html#tasks">Work programme</a> › Task 1</div>
-    <h1><span class="num">Task 01</span><br>Modeling &amp; simulation</h1>
-    <div class="facts">
-      <span class="chip">Task leader: <a href="https://cv.hal.science/nicolas-favrie">Nicolas Favrie</a></span>
-      <span class="chip">IUSTI, Aix-Marseille Université</span>
+
+
+<div class="hero compact hero-brand" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="crumbs"><a href="index.html">IChar</a> › <a href="index.html#tasks">Work programme</a> › Task 1</div>
+      <h1><span class="num">Task 01</span><br>Conception &amp; simulation</h1>
     </div>
+    <img class="hero-logo" src="assets/task1/brainstorm_012024.png" 
+    alt=""
+    style="max-width: 400px;">
   </div>
 </div>
 
 <div class="task-tabs" role="navigation" aria-label="Tasks">
   <div class="wrap">
-      <a href="task-1.html" aria-current="page">Task 1 · Modeling</a>
-      <a href="task-2.html">Task 2 · Imaging</a>
-      <a href="task-3.html">Task 3 · Assessment</a>
+      <a href="task-1.html" aria-current="page">Task 1 · Conception</a>
+      <a href="task-2.html">Task 2 · Modelling</a>
+      <a href="task-3.html">Task 3 · Experimentation</a>
   </div>
 </div>
 
@@ -66,23 +69,69 @@
     <div class="wrap">
       <div class="kicker">Objectives</div>
       <h2>What this task does</h2>
-      <div class="task-grid">
-        <div>
-          <!-- Edit the description of the task below (one <p> per paragraph) -->
-          <p>This task develops the <strong>3D hyperbolic gradient damage model</strong> at the core of IPERFrag. The model adds a damage micro-inertia, so damage does not spread instantaneously but propagates as a wave at finite speed. The whole set of equations is then hyperbolic, and can be solved with the finite-volume schemes used for wave problems.</p>
-          <p>The model is implemented in the open-source HPC code <a href="https://github.com/code-mphi/ECOGEN">ECOGEN</a>, to simulate dynamic fracture and fragmentation in 3D at a reasonable cost. Current work covers the formulation at finite strain, extensions to solid–fluid multiphase models, and implicit and variational solvers for the source terms.</p>
+
+        <div class="task-grid">
+          <div>
+            <p>The conception/production of an EM-driven test rig and associated samples. It serves two purposes:</p>
+            <ol>
+              <li>To understand how electro-magnetic loading can help produce highly controllable and repeatable dynamic impact tests for dynamic optical material characterization</li>
+              <li>To produce experimental data in a configuration extremely close to the actual magnetic pulse welding process (MPW)</li>
+            </ol>
+            <p><strong>Roadmap</strong></p>
+            <ol>
+              <li><strong>Find</strong> a loading configuration, and get a proof of concept on preliminary tests</li>
+              <li><strong>Optimize</strong> configuration and sample design based on finite-element simulations</li>
+              <li><strong>Validate</strong> UHS optical instrumentation of MPW</li>
+            </ol>
+        <div style="height: 100px;"></div>
+        <h2>On-going work</h2>
+            <ol>
+              <li>Experimental Parameter Investigation (Power vs angle to weld)</li>
+              <li>Optimizing Primary Vacuum to minimize <em>process glare</em> </li>
+            </ol>
+          </div>
+          <aside class="keyfacts" aria-label="Key facts">
+            <h3>Principle</h3>
+              <figure>
+                <img src="assets/task1/ligne-plate-1.png" alt="Prototype of the EM-driven impact rig" loading="lazy">
+              </figure>
+              <p> The <em>stripline</em> configuration is inspired by the GEPI developed 
+                at CEA Gramat, France [1]. A rapid variation of the electric current <strong>I</strong> 
+                generates a time-varying magnetic field <strong>H</strong> around the conductors, 
+                resulting in Laplace forces <strong>F</strong>. 
+                Opposite currents flowing through adjacent conductors generate repulsive forces that
+                push the electrodes apart, opening the circuit and triggering 
+                their high-speed free flight. </p>
+
+              <p style="font-size: 0.8em;">
+                [1] Héreil, P. L., &amp; Avrillaud, G. (2006, August).
+                <a href="https://doi.org/10.1051/jp4:2006134082"
+              target="_blank" rel="noopener noreferrer">
+                  Dynamic material characterization under ramp wave compression with GEPI device.
+                </a>
+                In <em>Journal de Physique IV (Proceedings)</em> (Vol. 134, pp. 535–540).
+              </p>
+          </aside>
         </div>
-        <aside class="members" aria-label="People">
-          <h3>People</h3>
-          <ul>
-            <li><a href="https://cv.hal.science/nicolas-favrie">Nicolas Favrie</a><span>Task leader, IUSTI, Aix-Marseille Université</span></li>
-              <li><a href="https://www.researchgate.net/profile/Adrien-Renaud-3">Adrien Renaud</a><span>Associate professor, IUSTI</span></li>
-              <li><a href="https://cv.hal.science/thomas-heuze">Thomas Heuzé</a><span>Professor, IRDL, Bretagne INP · Project PI</span></li>
-              <li>Farid Handa<span>PhD student since Oct. 2025, IUSTI</span></li>
-              <li>Kelch Ngouessi<span>PhD student since Oct. 2026, IUSTI</span></li>
-          </ul>
-        </aside>
-      </div>
+
+        <div class="task-figures">
+          <figure>
+            <div class="ph"><img src="assets/task1/animation_num.gif" alt="…" loading="lazy"></div>
+            <figcaption><strong>Simulation</strong> of the MPW process (COMSOL).</figcaption>
+          </figure>
+          <figure>
+            <div class="ph"><img src="assets/task1/sample.png" alt="…" loading="lazy"></div>
+            <figcaption><strong>FE-optimized sample</strong> geometry for UHS in-plane DIC measurement.</figcaption>
+          </figure>
+          <figure>
+            <div class="ph"><img src="assets/task1/setup.png" alt="…" loading="lazy"></div>
+            <figcaption><strong>Prototype</strong>  of an electromagnetic impact test bench inside a vacuum chamber.</figcaption>
+          </figure>
+          <figure>
+            <div class="ph"><img src="assets/task1/animation_exp_prelim.gif" alt="…" loading="lazy"></div>
+            <figcaption>Preliminary <strong>experiment</strong> as a proof of concept.</figcaption>
+          </figure>
+        </div>
     </div>
   </section>
 
@@ -101,19 +150,18 @@
 <footer>
   <div class="wrap">
     <div class="footer-top">
-      <a class="footer-logo" href="index.html" aria-label="IPERFrag home"><img src="assets/logo/iperfrag-logo.svg" alt="IPERFrag" width="110" height="126"></a>
+      <a class="footer-logo" href="index.html" aria-label="IChar home"><img src="assets/logo/IChar-share.png" alt="IChar" width="110" height="126"></a>
     <div class="funding">
-      <a class="anr-logo" href="https://anr.fr/Project-ANR-24-CE51-7152" aria-label="ANR project page">
+      <a class="anr-logo" href="https://anr.fr/Project-ANR-23-CE08-0015" aria-label="ANR project page">
         <img src="assets/anr-logo.png" alt="Agence Nationale de la Recherche" width="260" height="67">
       </a>
-      <p>This work is supported by the French National Research Agency (Agence Nationale de la Recherche, ANR) under the project IPERFrag, grant ANR-24-CE51-7152.</p>
+      <p>This work is supported by the French National Research Agency (Agence Nationale de la Recherche, ANR) under the project IPERFrag, grant ANR-23-CE08-0015.</p>
     </div>
       <div class="footer-share">
-        <img src="assets/logo/iperfrag-qr.svg" alt="QR code linking to anr-iperfrag.github.io" width="96" height="96">
-        <p><strong>Share this site</strong><br>Scan to open it on a phone.<br><a href="docs/IPERFrag_media_kit.zip">Logo &amp; QR code kit (zip)</a></p>
+        <img src="assets/logo/IChar-share.png" alt="QR code linking to anr-iperfrag.github.io" width="96" height="96">
       </div>
     </div>
-    <div class="legal">© 2025–2029 IPERFrag consortium · IRDL · IUSTI · GeM<span class="views" id="views" hidden></span></div>
+    <div class="legal">© 2025–2029 IChar consortium · GeM<span class="views" id="views" hidden></span></div>
   </div>
 </footer>
 
