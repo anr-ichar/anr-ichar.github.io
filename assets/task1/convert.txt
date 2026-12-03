@@ -1,0 +1,5 @@
+ convert PXL_20260413_162849610.jpg \
+  -resize 720x \
+  -brightness-contrast 20x15 \
+  -define png:compression-level=9 \
+  brainstorm.png
